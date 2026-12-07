@@ -2411,10 +2411,14 @@ namespace scls {
 		set_defined_balise("repeat", current_balise);
 
 		// Exotic objects
-		// Create the <object_3d> style
+		// Create the <turtle_3d> style
 		current_balise = std::make_shared<Balise_Datas>();
 		current_balise.get()->has_content = true;
 		set_defined_balise("turtle_3d", current_balise);
+		// Create the <parametric_surface> style
+		current_balise = std::make_shared<Balise_Datas>();
+		current_balise.get()->has_content = true;
+		set_defined_balise("parametric_surface", current_balise);
 	}
 
 	// Handle utilities balises
